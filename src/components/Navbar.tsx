@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: 'TV Shows',      to: '/tv-shows' },
   { label: 'Anime',         to: '/anime' },
   { label: 'New & Popular', to: '/genre/12' },
+  {label: 'LetterboxD',     to: '/letterboxD'}
 ];
 
 export default function Navbar() {
